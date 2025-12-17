@@ -1,0 +1,53 @@
+# Data
+csiro-biomass/
+*.csv
+!sample_submission.csv
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+wandb/
+mlruns/
+
+# Submission
+submission.csv
+
+# ref folder
+ref/*
+
+
